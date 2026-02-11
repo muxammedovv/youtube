@@ -1,0 +1,110 @@
+@import url("https://fonts.googleapis.com/css2?family=Archivo:ital,wght@0,100..900;1,100..900&display=swap");
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body {
+  margin-top: 50px;
+  margin-left: 50px;
+  background-color: rgba(0, 0, 0, 0.914);
+}
+.wrapper {
+  display: grid;
+  grid-template-columns: 1fr 2fr 3fr 2fr;
+  grid-template-rows: auto;
+  gap: 20px;
+}
+.child {
+  /* background-color: rgb(223, 217, 217); */
+  padding: 5px;
+  grid-column: 4;
+  height: 200px;
+  display: flex;
+  align-items: center;
+  border-radius: 20px;
+}
+.shorts {
+  width: 450xp;
+  height: 150px;
+  border-radius: 10px;
+}
+.item {
+  border-radius: 20px;
+  height: 90vh;
+  grid-column: 1/4;
+  grid-row: 1/10;
+}
+.title {
+  width: 200px;
+  font-family: "Archivo", sans-serif;
+  font-size: 20px;
+  color: white;
+}
+.text {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  padding-left: 20px;
+  font-family: "Archivo", sans-serif;
+  color: white;
+}
+.main-video {
+  border-radius: 20px;
+}
+.comment h1 {
+  color: white;
+  font-family: "Archivo", sans-serif;
+  font-size: 26px;
+}
+.count {
+  font-family: "Archivo", sans-serif;
+}
+.comment {
+  position: relative;
+  top: 30px;
+}
+.admin {
+  position: relative;
+  top: 50px;
+  display: flex;
+  gap: 10px;
+}
+.admin img {
+  border-radius: 50%;
+}
+.name {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  margin-left: 10px;
+  color: white;
+  align-items: center;
+  justify-content: center;
+}
+.btn {
+  border: none;
+  background-color: #ffffff;
+  color: rgb(0, 0, 0);
+  padding: 10px 20px;
+  border-radius: 35px;
+  cursor: pointer;
+  transition: 0.1s;
+}
+.btn:hover {
+  transform: scale(1.2);
+  background-color: blue;
+  color: white;
+}
+.admin-button {
+  margin-left: 100px;
+  display: flex;
+}
+.like {
+  margin-left: 100px;
+  display: flex;
+  cursor: pointer;
+  margin-top: 20px;
+  gap: 10px;
+}
